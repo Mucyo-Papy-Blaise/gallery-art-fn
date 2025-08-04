@@ -6,7 +6,10 @@
     "build": "next build",
     "dev": "next dev",
     "lint": "next lint",
-    "start": "next start"
+    "start": "next start",
+    "test-api": "node test-integration.js",
+    "setup": "node setup-env.js",
+    "quick-start": "node quick-start.js"
   },
   "dependencies": {
     "@emotion/is-prop-valid": "latest",

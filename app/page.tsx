@@ -1,13 +1,13 @@
 "use client"
 
 import { motion } from "framer-motion"
-import Header from "@/components/header"
-import HeroSection from "@/components/hero-section"
-import GallerySection from "@/components/gallery-section"
-import PopularArtists from "@/components/popular-artists"
-import FindArtSection from "@/components/find-art-section"
-import MoreToExplore from "@/components/more-to-explore"
-import Footer from "@/components/footer"
+import Header from "@/components/user/header"
+import HeroSection from "@/components/user/hero-section"
+import GallerySection from "@/components/user/gallery-section"
+import PopularArtists from "@/components/user/popular-artists"
+import FindArtSection from "@/components/user/find-art-section"
+import MoreToExplore from "@/components/user/more-to-explore"
+import Footer from "@/components/user/footer"
 
 export default function HomePage() {
   return (
